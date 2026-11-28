@@ -45,7 +45,7 @@ jobs:
         FIREBASE_SERVICE_ACCOUNT_2: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_2 }}
         FIREBASE_DATABASE_URL_2: ${{ secrets.FIREBASE_DATABASE_URL_2 }}
       run: |
-        python -u private_vip_1/x-private.py
+        python -u private_vip_1/xoilac.py
 
     - name: 🖼️ Push Banner
       run: |
