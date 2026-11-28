@@ -24,7 +24,7 @@ jobs:
       uses: actions/checkout@v4
       with:
         repository: koalakingkong/xoilac-private
-        token: ${{ secrets.PAT_TOKEN }}
+        token: ${{ secrets.GH_PAT }}
         path: private_vip_1
 
     - name: Cài đặt Python
